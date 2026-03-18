@@ -1,0 +1,37 @@
+# Java
+# Python
+*.pyc
+__pycache__/
+*.egg-info/
+.env
+venv/
+env/
+
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+target/
+.classpath
+.project
+.settings/
+bin/
+.idea/
+*.iml
+
+# HTML
+*.html.bak
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
